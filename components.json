@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot runtime",
+      "description": "Lets chats and workers use GitHub Copilot.",
+      "category": "provider",
+      "version": "2.0.4",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://registry.npmjs.org/@microsoft/copilot-sdk-darwin-arm64/-/copilot-sdk-darwin-arm64-2.0.4.tgz",
+          "sha256": "a914c77dc25fa7099c07ae47a401f25dc08cdbbe67d9919704e0c4b415bcf51b",
+          "size": 91217494,
+          "entry": "package/prebuilds/darwin-arm64/copilot-runtime"
+        },
+        "darwin-x64": {
+          "url": "https://registry.npmjs.org/@microsoft/copilot-sdk-darwin-x64/-/copilot-sdk-darwin-x64-2.0.4.tgz",
+          "sha256": "136383ec0f50557381517bf856f414b6d37e870e2e78ac44d03ac633cd97f21f",
+          "size": 103783219,
+          "entry": "package/prebuilds/darwin-x64/copilot-runtime"
+        },
+        "linux-x64": {
+          "url": "https://registry.npmjs.org/@microsoft/copilot-sdk-linux-x64/-/copilot-sdk-linux-x64-2.0.4.tgz",
+          "sha256": "82c6d06acd32091f0b9291dc36e872c791079595a7490264bded9193cdb7173f",
+          "size": 88910606,
+          "entry": "package/prebuilds/linux-x64/copilot-runtime"
+        },
+        "linux-arm64": {
+          "url": "https://registry.npmjs.org/@microsoft/copilot-sdk-linux-arm64/-/copilot-sdk-linux-arm64-2.0.4.tgz",
+          "sha256": "b3dc284042b7e4ae73f3fa3a69d83a15c8a9d40d06baae65ce8dcc22438fbf70",
+          "size": 93965024,
+          "entry": "package/prebuilds/linux-arm64/copilot-runtime"
+        },
+        "win32-x64": {
+          "url": "https://registry.npmjs.org/@microsoft/copilot-sdk-win32-x64/-/copilot-sdk-win32-x64-2.0.4.tgz",
+          "sha256": "41503cf7f6d7874a9227de01f8201ce973ff3a3f617b59acd1510b0ef357d696",
+          "size": 85557405,
+          "entry": "package/prebuilds/win32-x64/copilot-runtime.exe"
+        },
+        "win32-arm64": {
+          "url": "https://registry.npmjs.org/@microsoft/copilot-sdk-win32-arm64/-/copilot-sdk-win32-arm64-2.0.4.tgz",
+          "sha256": "e808896211a8f605ddb5ae1c0c620e478d7e854b970323b26f01a8c7de73dcbf",
+          "size": 92545600,
+          "entry": "package/prebuilds/win32-arm64/copilot-runtime.exe"
+        }
+      }
+    },
+    {
+      "id": "codex-cli",
+      "name": "Codex CLI",
+      "description": "OpenAI's Codex command-line tool, used by Codex chats and workers.",
+      "category": "provider",
+      "version": "0.174.0",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-aarch64-apple-darwin.tar.gz",
+          "sha256": "129aec211a2fcaffc7292fca4b7d9a413daa87b1cb562b83b31ed3058bb222d0",
+          "size": 111757402,
+          "entry": "codex-aarch64-apple-darwin"
+        },
+        "darwin-x64": {
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-apple-darwin.tar.gz",
+          "sha256": "aa52912c59d71e6bfd61ec8af2b5da193a36a333fb54bb81cc2a51da45d5957c",
+          "size": 121166866,
+          "entry": "codex-x86_64-apple-darwin"
+        },
+        "linux-x64": {
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "f724403204e9c42ce4d4f7d4a3de15b1d7aadb267cd0dd86e1f8d6e6da54aca1",
+          "size": 116702170,
+          "entry": "codex-x86_64-unknown-linux-musl"
+        },
+        "linux-arm64": {
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "0e9d1672dababe7ff0acdb78126d44faefaba7481805e7f1adad6f96e371275f",
+          "size": 118341914,
+          "entry": "codex-aarch64-unknown-linux-musl"
+        },
+        "win32-x64": {
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-x86_64-pc-windows-msvc.exe.tar.gz",
+          "sha256": "be31880752bd4c4936beb41cd803794f664a608e4f6e0a20a696e5c75dbb7ebc",
+          "size": 128149324,
+          "entry": "codex-x86_64-pc-windows-msvc.exe"
+        },
+        "win32-arm64": {
+          "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-aarch64-pc-windows-msvc.exe.tar.gz",
+          "sha256": "21698b13d7d478f9e37eee875c8e1a2089077909d5362f01407f1b69333318dc",
+          "size": 117762805,
+          "entry": "codex-aarch64-pc-windows-msvc.exe"
+        }
+      }
+    },
+    {
+      "id": "claude-code-cli",
+      "name": "Claude Code CLI",
+      "description": "Anthropic's Claude Code command-line tool, used by Claude chats and workers.",
+      "category": "provider",
+      "version": "2.1.337",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-arm64/-/claude-code-darwin-arm64-2.1.337.tgz",
+          "sha256": "d5b8bd31f76cd5691b6f44fa313b6dcdd72031a98638be5cf7d8fe0cb6c17388",
+          "size": 186567867,
+          "entry": "package/claude"
+        },
+        "darwin-x64": {
+          "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-darwin-x64/-/claude-code-darwin-x64-2.1.337.tgz",
+          "sha256": "9df25e47525c1524fde0cf71c8325d61a6db7121fa1b04ac121195ed19504d56",
+          "size": 192480467,
+          "entry": "package/claude"
+        },
+        "linux-x64": {
+          "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.337.tgz",
+          "sha256": "707ad7e061a871d06bb8bc6ef2d0b8ea9b75402b106bfc31fae0b3e0806740e9",
+          "size": 196161336,
+          "entry": "package/claude"
+        },
+        "linux-arm64": {
+          "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-arm64/-/claude-code-linux-arm64-2.1.337.tgz",
+          "sha256": "1911387cdcd5fa7ee40caa97705884d17e82e9f4f9dd7d7c94daea83eafcd20c",
+          "size": 194088942,
+          "entry": "package/claude"
+        },
+        "win32-x64": {
+          "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-x64/-/claude-code-win32-x64-2.1.337.tgz",
+          "sha256": "e2eeba4ef886073167c0534adc70809ee95478008688e7f58df75ea499ca18dd",
+          "size": 172577163,
+          "entry": "package/claude.exe"
+        },
+        "win32-arm64": {
+          "url": "https://registry.npmjs.org/@anthropic-ai/claude-code-win32-arm64/-/claude-code-win32-arm64-2.1.337.tgz",
+          "sha256": "8e2582647a3000cc47a0505e5fbcbc787800b3ae58474eb5240bdc715fe1011e",
+          "size": 195224701,
+          "entry": "package/claude.exe"
+        }
+      }
+    },
+    {
+      "id": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "description": "Google's Antigravity command-line tool, used by Antigravity chats and workers.",
+      "category": "provider",
+      "version": "1.6.4",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/darwin-arm/cli_mac_arm64.tar.gz",
+          "sha256": "3efb2d78bd8f0d22fa8114b04c915b242511fe7c857ebba16ab70a7126fa5ad8",
+          "size": 113847356,
+          "entry": "antigravity"
+        },
+        "darwin-x64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/darwin-x64/cli_mac_x64.tar.gz",
+          "sha256": "9429e0cc40d6c7cca1318101afb1896cfd5ac841b27ae7100b5293fa034ef5d7",
+          "size": 122288085,
+          "entry": "antigravity"
+        },
+        "linux-x64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-x64/cli_linux_x64.tar.gz",
+          "sha256": "67034c90fbd89a50bf474a1031c2aef8a4af9233ee9bab085a103636cd417ff0",
+          "size": 133361554,
+          "entry": "antigravity"
+        },
+        "linux-arm64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-arm/cli_linux_arm64.tar.gz",
+          "sha256": "eeade1b2b4f13bb950c1eceea202ba3ed3476ddc09a356ee442c711293361564",
+          "size": 122308845,
+          "entry": "antigravity"
+        },
+        "win32-x64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/windows-x64/cli_windows_x64.exe",
+          "format": "file",
+          "sha256": "a96005a611213c9136a0d54c3b842076c2ee93ee7fd40455e24bd84da1203018",
+          "size": 335365632,
+          "entry": "agy.exe"
+        },
+        "win32-arm64": {
+          "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/windows-arm/cli_windows_arm64.exe",
+          "format": "file",
+          "sha256": "ab46ccac2745e9f5b8c7cd14a83eeb9a0f6788d2eb411aa9c4aebc38053b237c",
+          "size": 311477064,
+          "entry": "agy.exe"
+        }
+      }
+    },
+    {
+      "id": "github-tools",
+      "name": "GitHub tools",
+      "description": "GitHub's own tool server: look up pull requests, issues, code and checks.",
+      "category": "tool",
+      "version": "2.3.0",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Darwin_arm64.tar.gz",
+          "sha256": "dbe8322b27ab50af8e378e0ceebabb98512ac481e498bd5d239d95a8c2a8a93e",
+          "size": 9229218,
+          "entry": "github-mcp-server"
+        },
+        "darwin-x64": {
+          "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Darwin_x86_64.tar.gz",
+          "sha256": "38acb7d9794fde8e0bfe808ac2e6e3c99cd5d8191b7704758da7f9e6a476edf4",
+          "size": 9844834,
+          "entry": "github-mcp-server"
+        },
+        "linux-x64": {
+          "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Linux_x86_64.tar.gz",
+          "sha256": "c420926e6a59bf29b18eb80c36f0f48fafb733c3c008bb1d487c294f4d3c6fd7",
+          "size": 9608158,
+          "entry": "github-mcp-server"
+        },
+        "linux-arm64": {
+          "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Linux_arm64.tar.gz",
+          "sha256": "6f79d97406ab6ac5a19f418f25ad5eca2a739f8d651d3b59595cbb90c0b8b648",
+          "size": 8764561,
+          "entry": "github-mcp-server"
+        },
+        "win32-x64": {
+          "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_x86_64.zip",
+          "sha256": "15b658171f82622975f9d72037c7ad1ce8a5124cd1d516925c19c908a5b646d8",
+          "size": 9844592,
+          "entry": "github-mcp-server.exe"
+        },
+        "win32-arm64": {
+          "url": "https://github.com/github/github-mcp-server/releases/download/v2.3.0/github-mcp-server_Windows_arm64.zip",
+          "sha256": "0476af53024a9d9256737592b1e4b70cfb7bd815fd9d43cec4213b6b74856abf",
+          "size": 8874240,
+          "entry": "github-mcp-server.exe"
+        }
+      }
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "description": "Makes the copy of a Project each task works in, and merges it back. Needed where no Git is installed; faster on a Mac.",
+      "category": "tool",
+      "version": "2.56.1",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1-1/dugite-native-v2.56.1-43cd244-macOS-arm64.tar.gz",
+          "sha256": "50d3cc0c2370304a137f52083912607b458fd05b2e1fed323379a8d264b5582a",
+          "size": 63505301,
+          "entry": "bin/git"
+        },
+        "darwin-x64": {
+          "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1-1/dugite-native-v2.56.1-43cd244-macOS-x64.tar.gz",
+          "sha256": "4522e2bdcc52c8f205f5fe561d337a24fa0a16d190ac47eb85fcc09a5fdb9da4",
+          "size": 67474483,
+          "entry": "bin/git"
+        },
+        "linux-x64": {
+          "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1-1/dugite-native-v2.56.1-43cd244-ubuntu-x64.tar.gz",
+          "sha256": "ec5d29407d0cf0a0cbd00bbd89b79a91a8213c03581893fcc5e3709387c9ca19",
+          "size": 67478414,
+          "entry": "bin/git"
+        },
+        "linux-arm64": {
+          "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1-1/dugite-native-v2.56.1-43cd244-ubuntu-arm64.tar.gz",
+          "sha256": "6b6ee4dd181bc513d4a5b63be9ddfd11c629c870a6bcd4fa5485ab9348f6e8be",
+          "size": 25260990,
+          "entry": "bin/git"
+        },
+        "win32-x64": {
+          "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1-1/dugite-native-v2.56.1-43cd244-windows-x64.tar.gz",
+          "sha256": "1f5d4b9bea63233fdf76edd66b5b9555da12e5ca6769fc5bed2937a7d9bd4725",
+          "size": 47023412,
+          "entry": "cmd/git.exe"
+        },
+        "win32-arm64": {
+          "url": "https://github.com/desktop/dugite-native/releases/download/v2.56.1-1/dugite-native-v2.56.1-43cd244-windows-arm64.tar.gz",
+          "sha256": "81ca7b488dd09fa1a6d034130ed567f9ab59f3bfbf3006a0f383f43d37641a09",
+          "size": 44389682,
+          "entry": "cmd/git.exe"
+        }
+      }
+    }
+  ]
+}
